@@ -6,10 +6,10 @@ $(document).ready(function(){
 	    if(!$(this).hasClass("caged")){
 		var number = 1 + Math.floor(Math.random() * 14);
 		if(number < 11){
-		    var image = chrome.extension.getURL("img/"+number+".jpg");
+		    var image = chrome.runtime.getURL("img/"+number+".jpg");
 		}
 		else{
-		    var image = chrome.extension.getURL("img/"+number+".gif");
+		    var image = chrome.runtime.getURL("img/"+number+".gif");
 		}
 		var width = $(this).width();
 		var height = $(this).height();
